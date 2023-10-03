@@ -1,5 +1,5 @@
 Инструкция по получении данных карты:
-1. Заходите на нужный сервер в Minecraft
+1. Зайдите на нужный сервер в Minecraft
 
 ![](https://raw.githubusercontent.com/KOTOKOPOLb/SP-Tools/master/wiki/1.png)
 
